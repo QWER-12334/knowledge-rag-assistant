@@ -36,7 +36,7 @@ flowchart TD
 | 后端框架 | FastAPI + Uvicorn |
 | 向量数据库 | ChromaDB（本地持久化） |
 | Embedding 模型 | bge-m3（SiliconFlow API） |
-| 大语言模型 | DeepSeek（SiliconFlow API） |
+| 大语言模型 | Qwen2.5-7B-lnstruct 流式生成 |
 | 前端 | 原生 HTML + JS |
 
 ## 目录结构
